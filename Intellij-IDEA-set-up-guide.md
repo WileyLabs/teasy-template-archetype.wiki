@@ -7,14 +7,14 @@ In IntelliJ IDEA:
  <br>ArtifactId: teasy-template-archetype, 
  <br>Version: ![](https://maven-badges.herokuapp.com/maven-central/com.wiley/teasy-template-archetype/badge.svg)
  <br>And click Ok.
- ![](1.png)
+ ![](https://raw.githubusercontent.com/WileyLabs/teasy-template-archetype/a1e04cb424788d97a544907deea0b2d83697f8fb/1.png)
  2. Select saved archetype and click Next.
- ![](2.png)
+ ![](https://raw.githubusercontent.com/WileyLabs/teasy-template-archetype/a1e04cb424788d97a544907deea0b2d83697f8fb/2.png)
  3. Fill all input fields with your project information and click next.
- ![](3.png)
+ ![](https://raw.githubusercontent.com/WileyLabs/teasy-template-archetype/a1e04cb424788d97a544907deea0b2d83697f8fb/3.png)
  4. Check that all data is correct and click Next.
- ![](4.png)
+![](https://raw.githubusercontent.com/WileyLabs/teasy-template-archetype/a1e04cb424788d97a544907deea0b2d83697f8fb/4.png)
  5. Check that all data is correct and click Finish.
- ![](5.png)
+![](https://raw.githubusercontent.com/WileyLabs/teasy-template-archetype/a1e04cb424788d97a544907deea0b2d83697f8fb/5.png)
  
  The IDEA will create all needed packages automatically and ask you to add the project like maven project.
