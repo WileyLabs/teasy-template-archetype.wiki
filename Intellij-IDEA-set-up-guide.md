@@ -1,0 +1,20 @@
+In IntelliJ IDEA:
+ 
+ Go to File > New > Project, then:
+ 
+ 1. Choose Maven project, click Add Archetype, and fill all input fields with following information: 
+ <br>GroupId: com.wiley, 
+ <br>ArtifactId: teasy-template-archetype, 
+ <br>Version: ![](https://maven-badges.herokuapp.com/maven-central/com.wiley/teasy-template-archetype/badge.svg)
+ <br>And click Ok.
+ ![](1.png)
+ 2. Select saved archetype and click Next.
+ ![](2.png)
+ 3. Fill all input fields with your project information and click next.
+ ![](3.png)
+ 4. Check that all data is correct and click Next.
+ ![](4.png)
+ 5. Check that all data is correct and click Finish.
+ ![](5.png)
+ 
+ The IDEA will create all needed packages automatically and ask you to add the project like maven project.
