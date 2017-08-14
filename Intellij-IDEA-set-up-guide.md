@@ -3,7 +3,7 @@ In IntelliJ IDEA:
  Go to File > New > Project, then:
  
  1. Choose Maven project, click Add Archetype, and fill all input fields with following information: 
- <br>GroupId: com.wiley, 
+ <br>GroupId: com.my_org_name, 
  <br>ArtifactId: teasy-template-archetype, 
  <br>Version: ![](https://maven-badges.herokuapp.com/maven-central/com.wiley/teasy-template-archetype/badge.svg)
  <br>And click Ok.
